@@ -1,0 +1,16 @@
+[package]
+name = "parallel_ETL"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num_cpus = "1.13"
+csv = "1.1.6"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+serde_json = "1.0"
+rusqlite = "0.26.2"
+rlink = "0.6"
+prometheus = "0.11.0"
+warp = "0.3"
+smartcore = "0.2"
